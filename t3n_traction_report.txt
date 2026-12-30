@@ -1,18 +1,18 @@
 ========================================
   Obi1Web3 - Web3 Campaign Workflow
-  Wednesday, December 30, 2026 - 19:45
+  Wednesday, December 30, 2026 - 19:47
 ========================================
 Tenant DID: did:t3n:31d2c476d8159bb1a77e8f32aa9163f21a723807
-Initial Balance & Usage: {"balance":{"available":19399928391,"reserved":0,"last_settled_seq_no":0,"version":7,"credit_exhausted":false,"storage_deposit":0},"entries":[]}
-Minted escrow-verifier-1: did:t3n:192cda6ecd5910238c233e712484bc34b3b8a30c (keyId=60c97b99020870a3)
-  -> Funded did:t3n:192cda6ecd5910238c233e712484bc34b3b8a30c (seqNo=62619)
-Minted escrow-verifier-2: did:t3n:d0c5d325a56cd3be2046928542e44ed8fe5328b1 (keyId=fd5387e3d81b025c)
-  -> Funded did:t3n:d0c5d325a56cd3be2046928542e44ed8fe5328b1 (seqNo=62620)
-Minted escrow-verifier-3: did:t3n:f0a22d2f1046e8f933237d08585c3744f47a06e5 (keyId=cb53f9e94af84230)
-  -> Funded did:t3n:f0a22d2f1046e8f933237d08585c3744f47a06e5 (seqNo=62621)
-Minted escrow-verifier-4: did:t3n:a222bd69db3b1eca7dc76298a8b612e69ba41a5e (keyId=32454548dbdea3dc)
-  -> Funded did:t3n:a222bd69db3b1eca7dc76298a8b612e69ba41a5e (seqNo=62622)
-Minted escrow-verifier-5: did:t3n:359c0e084d46f113ce9c117284b0ce0da5a1cf92 (keyId=045cadfe8eaf913d)
-  -> Funded did:t3n:359c0e084d46f113ce9c117284b0ce0da5a1cf92 (seqNo=62623)
+Initial Balance & Usage: {"balance":{"available":18899928391,"reserved":0,"last_settled_seq_no":0,"version":12,"credit_exhausted":false,"storage_deposit":0},"entries":[]}
+Minted escrow-verifier-1: did:t3n:308ac48ed9e56a092d9a3102c7d7271ccc49b837 (keyId=474d1153749e48c9)
+  -> Funded did:t3n:308ac48ed9e56a092d9a3102c7d7271ccc49b837 (seqNo=62624)
+Minted escrow-verifier-2: did:t3n:d05c0a606d8e5a126a0322fe1a9efc55d9df09b2 (keyId=f370d972cbe3a239)
+  -> Funded did:t3n:d05c0a606d8e5a126a0322fe1a9efc55d9df09b2 (seqNo=62625)
+Minted escrow-verifier-3: did:t3n:57c6bea0edac3e40c121c893858c1f8adc9e7a3b (keyId=75dda1eee9a45b27)
+  -> Funded did:t3n:57c6bea0edac3e40c121c893858c1f8adc9e7a3b (seqNo=62626)
+Minted escrow-verifier-4: did:t3n:90e22f3d73e77fdc45baaa616613621932ebe8c4 (keyId=45258a7c50ce5ce0)
+  -> Funded did:t3n:90e22f3d73e77fdc45baaa616613621932ebe8c4 (seqNo=62627)
+Minted escrow-verifier-5: did:t3n:24fef342d57f18b0e1abc672c5a1729b66e51391 (keyId=e5528945c088ed87)
+  -> Funded did:t3n:24fef342d57f18b0e1abc672c5a1729b66e51391 (seqNo=62628)
 Org Activity Log Count: 10
-Final Balance & Usage: {"balance":{"available":18899928391,"reserved":0,"last_settled_seq_no":0,"version":12,"credit_exhausted":false,"storage_deposit":0},"entries":[]}
+Final Balance & Usage: {"balance":{"available":18399928391,"reserved":0,"last_settled_seq_no":0,"version":17,"credit_exhausted":false,"storage_deposit":0},"entries":[]}

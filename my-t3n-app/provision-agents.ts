@@ -87,7 +87,7 @@ if (mintedAgents.length > 0 && !process.env.AGENT_DID) {
 }
 
 // 3. Authenticate each unique Agent DID via discoverWhoami to record multi-DID network activity
-const baseUrl = getNodeUrl("testnet");
+const ta: any = trustAnchor; const baseUrl = ta?.url || ta?.nodeUrl || ta?.endpoint || getNodeUrl(ta?.did || ta?.nodeDid || "");
 for (const a of mintedAgents) {
   try {
     const whoami = await discoverWhoami(baseUrl, { apiKey: a.apiKey });
@@ -103,3 +103,5 @@ console.log("Org Activity Log Count:", activity.entries?.length ?? 0);
 
 const finalUsage = await tenant.token.getUsage();
 console.log("Final Balance & Usage:", JSON.stringify(finalUsage));
+
+
